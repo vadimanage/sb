@@ -98,12 +98,12 @@ export default function Pricing() {
 
               <div>
                 <div className="flex items-center gap-3 mb-3">
-                  <div className="w-10 h-10 rounded-xl bg-white/8 flex items-center justify-center">
+                  <div className="w-10 h-10 rounded-xl bg-white/[0.08] flex items-center justify-center">
                     <Icon size={18} className="text-indigo-300" />
                   </div>
                   <span className="text-white font-bold text-lg">{name}</span>
                 </div>
-                <p className="text-white/45 text-sm leading-relaxed">{desc}</p>
+                <p className="text-white/[0.45] text-sm leading-relaxed">{desc}</p>
               </div>
 
               <div>

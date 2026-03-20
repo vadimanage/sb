@@ -155,11 +155,11 @@ export default function UseCases() {
               <span className={`text-xs font-bold uppercase tracking-widest ${c.color}`}>{c.label}</span>
             </div>
             <h3 className="text-2xl font-bold text-white mb-3">{c.title}</h3>
-            <p className="text-white/55 text-sm leading-relaxed mb-6">{c.desc}</p>
+            <p className="text-white/[0.55] text-sm leading-relaxed mb-6">{c.desc}</p>
 
             <ul className="space-y-2.5">
               {c.points.map(p => (
-                <li key={p} className="flex items-center gap-3 text-sm text-white/75">
+                <li key={p} className="flex items-center gap-3 text-sm text-white/[0.75]">
                   <div className={`w-1.5 h-1.5 rounded-full ${c.color.replace('text-', 'bg-')}`} />
                   {p}
                 </li>
@@ -192,7 +192,7 @@ export default function UseCases() {
             </div>
 
             {/* Quote */}
-            <div className="bg-white/4 rounded-2xl p-5 border border-white/8">
+            <div className="bg-white/4 rounded-2xl p-5 border border-white/[0.08]">
               <p className="text-white/70 text-sm italic leading-relaxed mb-3">"{c.quote.replace(/"/g, '')}"</p>
               <p className="text-white/40 text-xs font-medium">— {c.author}</p>
             </div>

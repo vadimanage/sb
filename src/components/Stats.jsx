@@ -53,7 +53,7 @@ export default function Stats() {
               <Counter end={value} suffix={suffix} />
             </div>
             <div className="text-white/80 font-semibold text-sm md:text-base mb-1">{label}</div>
-            <div className="text-white/35 text-xs md:text-sm">{sub}</div>
+            <div className="text-white/[0.35] text-xs md:text-sm">{sub}</div>
           </div>
         ))}
       </div>

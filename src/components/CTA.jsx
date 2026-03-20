@@ -7,7 +7,7 @@ export default function CTA() {
         <div className="relative glass-card rounded-3xl p-12 md:p-16 text-center overflow-hidden border border-indigo-500/20">
           {/* Background decoration */}
           <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[600px] h-[300px] bg-indigo-600/10 rounded-full blur-3xl pointer-events-none" />
-          <div className="absolute bottom-0 left-1/4 w-96 h-48 bg-purple-600/8 rounded-full blur-3xl pointer-events-none" />
+          <div className="absolute bottom-0 left-1/4 w-96 h-48 bg-purple-600/[0.08] rounded-full blur-3xl pointer-events-none" />
           <div className="absolute bottom-0 right-1/4 w-96 h-48 bg-emerald-600/5 rounded-full blur-3xl pointer-events-none" />
 
           {/* Grid overlay */}
@@ -30,7 +30,7 @@ export default function CTA() {
               <span className="gradient-text">Second Brain</span>
             </h2>
 
-            <p className="text-white/55 text-lg md:text-xl max-w-2xl mx-auto mb-10 leading-relaxed">
+            <p className="text-white/[0.55] text-lg md:text-xl max-w-2xl mx-auto mb-10 leading-relaxed">
               Stop losing valuable insights to forgotten notes and missed recordings.
               SecondBrain captures, transcribes, and summarises everything —
               so your team's knowledge grows with every conversation.
@@ -47,7 +47,7 @@ export default function CTA() {
               </button>
             </div>
 
-            <div className="flex flex-wrap items-center justify-center gap-8 text-sm text-white/35">
+            <div className="flex flex-wrap items-center justify-center gap-8 text-sm text-white/[0.35]">
               <span>No credit card required</span>
               <span className="w-1 h-1 rounded-full bg-white/20 hidden sm:block" />
               <span>Set up in under 5 minutes</span>

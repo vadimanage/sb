@@ -88,7 +88,7 @@ export default function Hero() {
         </h1>
 
         {/* Subheadline with typewriter */}
-        <p className="animate-slide-up delay-200 text-lg md:text-xl text-white/55 max-w-2xl mx-auto mb-10 leading-relaxed">
+        <p className="animate-slide-up delay-200 text-lg md:text-xl text-white/[0.55] max-w-2xl mx-auto mb-10 leading-relaxed">
           SecondBrain listens, transcribes, and summarises your{' '}
           <span className="text-white/90 font-semibold">
             {displayed}
@@ -115,7 +115,7 @@ export default function Hero() {
         </div>
 
         {/* Trust pills */}
-        <div className="animate-fade-in delay-500 flex flex-wrap items-center justify-center gap-4 text-sm text-white/45 mb-20">
+        <div className="animate-fade-in delay-500 flex flex-wrap items-center justify-center gap-4 text-sm text-white/[0.45] mb-20">
           {['No credit card required', 'On-premise available', 'GDPR compliant', '98% accuracy'].map(item => (
             <span key={item} className="flex items-center gap-1.5">
               <CheckCircle2 size={13} className="text-emerald-400" />

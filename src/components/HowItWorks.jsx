@@ -60,7 +60,7 @@ export default function HowItWorks() {
                 <div className="flex flex-col md:flex-row gap-6 items-start">
                   {/* Step number + icon */}
                   <div className="flex items-center gap-4 shrink-0">
-                    <span className="text-5xl font-black text-white/8 font-mono leading-none">{number}</span>
+                    <span className="text-5xl font-black text-white/[0.08] font-mono leading-none">{number}</span>
                     <div className={`w-14 h-14 rounded-2xl bg-gradient-to-br ${color} flex items-center justify-center shadow-lg shrink-0`}>
                       <Icon size={26} className="text-white" />
                     </div>

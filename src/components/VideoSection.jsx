@@ -130,10 +130,10 @@ function LiveDemo() {
                 className="flex gap-2.5 animate-slide-up"
                 style={{ opacity: 1 }}
               >
-                <span className="text-white/25 text-xs font-mono pt-0.5 shrink-0">{line.time}</span>
+                <span className="text-white/[0.25] text-xs font-mono pt-0.5 shrink-0">{line.time}</span>
                 <div>
                   <span className="text-indigo-400 text-xs font-semibold">{line.speaker}: </span>
-                  <span className="text-white/75 text-sm leading-relaxed">{line.text}</span>
+                  <span className="text-white/[0.75] text-sm leading-relaxed">{line.text}</span>
                 </div>
               </div>
             ))}
@@ -217,18 +217,18 @@ export default function VideoSection() {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start mb-20">
           <div>
             <h3 className="text-2xl font-bold text-white mb-2">See it work — live</h3>
-            <p className="text-white/45 text-sm mb-6">Watch SecondBrain transcribe a meeting and generate a summary in real time.</p>
+            <p className="text-white/[0.45] text-sm mb-6">Watch SecondBrain transcribe a meeting and generate a summary in real time.</p>
             <LiveDemo />
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             {benefits.map(({ icon: Icon, color, bg, border, title, desc }) => (
-              <div key={title} className="feature-card">
+              <div key={title} className="feature-card group">
                 <div className={`w-10 h-10 rounded-xl ${bg} border ${border} flex items-center justify-center mb-4`}>
                   <Icon size={20} className={color} />
                 </div>
                 <h4 className="text-white font-semibold text-sm mb-2">{title}</h4>
-                <p className="text-white/45 text-xs leading-relaxed">{desc}</p>
+                <p className="text-white/[0.45] text-xs leading-relaxed">{desc}</p>
               </div>
             ))}
           </div>

@@ -9,7 +9,7 @@ const links = {
 
 export default function Footer() {
   return (
-    <footer className="bg-[#0a0a14] border-t border-white/8 pt-16 pb-8 px-6">
+    <footer className="bg-[#0a0a14] border-t border-white/[0.08] pt-16 pb-8 px-6">
       <div className="max-w-7xl mx-auto">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-6 gap-10 mb-12">
           {/* Brand */}
@@ -27,7 +27,7 @@ export default function Footer() {
             </p>
 
             {/* Contact */}
-            <div className="space-y-2 text-sm text-white/35">
+            <div className="space-y-2 text-sm text-white/[0.35]">
               <div className="flex items-center gap-2">
                 <Mail size={13} />
                 <span>hello@secondbrain.ai</span>
@@ -73,7 +73,7 @@ export default function Footer() {
         </div>
 
         {/* Divider */}
-        <div className="border-t border-white/8 pt-8 flex flex-col md:flex-row items-center justify-between gap-4">
+        <div className="border-t border-white/[0.08] pt-8 flex flex-col md:flex-row items-center justify-between gap-4">
           <p className="text-white/30 text-sm">
             © 2026 SecondBrain AI. All rights reserved.
           </p>
@@ -82,7 +82,7 @@ export default function Footer() {
             <a href="#" className="hover:text-white/60 transition-colors">Terms of Service</a>
             <a href="#" className="hover:text-white/60 transition-colors">Cookie Settings</a>
           </div>
-          <div className="flex items-center gap-2 text-white/25 text-xs">
+          <div className="flex items-center gap-2 text-white/[0.25] text-xs">
             <div className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" />
             All systems operational
           </div>
